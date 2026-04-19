@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Israel Quispitupa</title>
+    <link rel="stylesheet" href="israel.css">
+</head>
+<body>
+    <div class="contenedor1">
+        <header>
+            <h1>Israel Quispitupa</h1>
+            <p>Ingeniería de Sistemas | Desarrollo & Tecnología</p>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="biografia.html">Biografía</a></li>
+                <li><a href="familia.html">Familia</a></li>
+                <li><a href="estudios.html">Estudios</a></li>
+                <li><a href="materiales.html">Materiales</a></li>
+                <li><a href="album.html">Álbum</a></li>
+                <li><a href="descargas.html">Descargas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="contenido-central">
+            <section>
+                <h2>Contacto Profesional</h2>
+                <article>
+                    <h3>Envíame un mensaje</h3>
+                    <form action="#" method="post" style="display: flex; flex-direction: column; gap: 15px;">
+                        
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" required style="padding: 10px; background: #333; color: white; border: 1px solid #555; border-radius: 6px; font-family: inherit;">
+                        
+                        <label for="correo">Correo:</label>
+                        <input type="email" id="correo" required style="padding: 10px; background: #333; color: white; border: 1px solid #555; border-radius: 6px; font-family: inherit;">
+                        
+                        <label for="edad">Edad:</label>
+                        <select id="edad" style="padding: 10px; background: #333; color: white; border: 1px solid #555; border-radius: 6px; font-family: inherit;">
+                            <option value="18-25">18 a 25 años</option>
+                            <option value="26-35">26 a 35 años</option>
+                            <option value="36+">Más de 36 años</option>
+                        </select>
+
+                        <label>Intereses:</label>
+                        <div>
+                            <input type="checkbox" id="web"><label for="web"> Desarrollo Web </label>
+                            <input type="checkbox" id="hw"><label for="hw"> Hardware </label>
+                        </div>
+
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" rows="4" required style="padding: 10px; background: #333; color: white; border: 1px solid #555; border-radius: 6px; font-family: inherit;"></textarea>
+                        
+                        <button type="submit" style="padding: 12px; background: #0078D4; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 15px;">Enviar Formulario</button>
+                    </form>
+                </article>
+            </section>
+            <aside>
+                <h3>Social</h3>
+                <p style="margin-bottom: 10px;"><a href="https://facebook.com" target="_blank">Mi Facebook</a></p>
+                <p><a href="https://instagram.com" target="_blank">Mi Instagram</a></p>
+                <div class="buscador">
+                    <h4>Buscar</h4>
+                    <input type="text" placeholder="Escribe aquí...">
+                    <button>Buscar</button>
+                </div>
+            </aside>
+        </div>
+        <footer><p>&copy; 2026 Israel Faraón Quispitupa Ccama - UTEA</p></footer>
+    </div>
+</body>
+</html>
